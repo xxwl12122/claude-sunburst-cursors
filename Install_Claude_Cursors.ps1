@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== Claude Sunburst Cursors v1.0.0 安装向导 ===" -ForegroundColor DarkYellow
+    Write-Host "=== Claude Sunburst Cursors v1.2.1 安装向导 ===" -ForegroundColor DarkYellow
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 暖橘金菊 Amber（浓缩棕绒 + 古金描边 + 暖橘太阳菊，推荐）"
